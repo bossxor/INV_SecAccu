@@ -30,6 +30,7 @@
     <string name="add_favorite">시간 서버 추가</string>
     <string name="add_favorite_confirm">추가</string>
     <string name="alarm_hint">매시 59분 50초부터 초마다 삑, 13:00·14:00처럼 정각에 한 번 더 크게. 오버레이도 점점 빨개집니다.</string>
+    <string name="alarm_lead_control">알람 시작 시점 (몇 초 전)</string>
     <string name="alarm_lead_label">10초 전부터</string>
     <string name="alarm_target_custom">접속 시각 %1$s (탭해서 변경)</string>
     <string name="alarm_target_exact">접속 시각: 매시 정각 (탭해서 변경)</string>
