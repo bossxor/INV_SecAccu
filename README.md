@@ -7,12 +7,12 @@
 | 항목 | 값 |
 |------|-----|
 | 패키지명 | `com.secaccu.clock.debug` |
-| 버전 | 1.0.0-debug (versionCode: 1) |
+| 디코딩한 원본의 내부 버전 | 1.0.0-debug (versionCode: 1) |
 | minSdk | 26 |
 | targetSdk | 34 |
 | 저장소 | **Public** — https://github.com/bossxor/INV_SecAccu |
 | 다른 작업물 | https://bossxor.github.io/works-dashboard/ |
-| 최신 릴리스 | [v1.2.2](https://github.com/bossxor/INV_SecAccu/releases/tag/v1.2.2) |
+| 배포 태그 | [v1.2.2](https://github.com/bossxor/INV_SecAccu/releases/tag/v1.2.2) |
 
 ## 다운로드 (지인 공유용)
 
@@ -59,8 +59,7 @@ SecAccu/
 ├── apktool.yml
 ├── res/                     # 리소스
 ├── smali/ … smali_classes4/ # Dalvik 바이트코드
-├── tools/
-│   └── PressTimingTest.java # 접속 시각/알람 타이밍 단위 테스트
+├── tests/                   # 디코딩한 레이아웃의 접근성 검사
 ├── original/
 └── unknown/
 ```
@@ -82,15 +81,16 @@ adb install -r SecAccu-signed.apk
 
 `SecAccu-built.apk`(미서명)는 `.gitignore` 대상입니다. 배포·설치는 **SecAccu-signed.apk**를 사용하세요.
 
-## 단위 테스트
+## 리소스 검사
+
+저장소 루트에서 Python 3.9 이상으로 실행합니다.
 
 ```bash
-cd tools
-javac PressTimingTest.java
-java PressTimingTest
+python3 tests/test_alarm_lead_accessibility.py
+python3 tests/test_favorite_action_targets.py
 ```
 
-성공 시 `ALL PASSED`가 출력됩니다.
+알람 슬라이더의 설명과 즐겨찾기 편집·삭제 버튼의 터치 영역을 XML에서 검사합니다. 이 검사는 배포 APK의 실제 터치·음성 안내나 알람 동작을 검증하지 않습니다.
 
 ## 주요 컴포넌트
 
