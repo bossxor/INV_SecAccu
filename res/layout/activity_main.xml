@@ -3,7 +3,7 @@
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
         <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/headerRow" android:layout_width="match_parent" android:layout_height="wrap_content">
-            <ImageView android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_stat_clock" android:contentDescription="@string/app_name" app:tint="@color/accent" />
+            <ImageView android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_stat_clock" android:importantForAccessibility="no" app:tint="@color/accent" />
             <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/app_name" android:layout_weight="1.0" android:layout_marginStart="12.0dp" />
         </LinearLayout>
         <TextView android:textSize="14.0sp" android:textColor="@color/text_secondary" android:id="@id/subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/subtitle" />
